@@ -83,17 +83,17 @@
   "msrp": {
    "nombre": "Market Share RP",
    "unidad": "%",
-   "real": "94 %",
+   "real": "93,8 %",
    "ppto": "95 %",
-   "ejec": 98.9,
+   "ejec": 98.7,
    "p": 1
   },
   "ubrp": {
    "nombre": "Revisiones periódicas",
    "unidad": "",
-   "real": "$12.470 M",
-   "ppto": "$13.139 M",
-   "ejec": 94.9,
+   "real": "$14.672 M",
+   "ppto": "$14.303 M",
+   "ejec": 102.6,
    "p": 1,
    "sub": "Utilidad bruta (UB)"
   },
@@ -119,9 +119,9 @@
   "ubtv": {
    "nombre": "Trabajos varios",
    "unidad": "",
-   "real": "$5.486 M",
+   "real": "$5.684 M",
    "ppto": "$5.617 M",
-   "ejec": 97.7,
+   "ejec": 101.2,
    "p": 1,
    "sub": "Utilidad bruta (UB)"
   },
