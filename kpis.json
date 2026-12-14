@@ -137,7 +137,7 @@
   "irst": {
    "nombre": "IRST",
    "unidad": "%",
-   "real": "99,78 %",
+   "real": "99,80 %",
    "ppto": "100 %",
    "ejec": 100,
    "p": 2
@@ -145,36 +145,36 @@
   "trest": {
    "nombre": "Tiempo promedio de restablecimiento",
    "unidad": "h",
-   "real": "24,3",
+   "real": "28,0",
    "ppto": "30",
-   "ejec": 123,
+   "ejec": 107,
    "inverso": true,
    "p": 2
   },
   "emc": {
    "nombre": "Atención emergencias controladas",
    "unidad": "h",
-   "real": "4,94",
+   "real": "4,74",
    "ppto": "10",
-   "ejec": 202,
+   "ejec": 211,
    "inverso": true,
    "p": 2
   },
   "emnc": {
    "nombre": "Atención emergencias no controladas",
    "unidad": "min",
-   "real": "31",
+   "real": "29",
    "ppto": "35",
-   "ejec": 114,
+   "ejec": 118,
    "inverso": true,
    "p": 2
   },
   "spv": {
    "nombre": "Solución en primera visita",
    "unidad": "%",
-   "real": "54 %",
+   "real": "53 %",
    "ppto": "50 %",
-   "ejec": 108,
+   "ejec": 106,
    "p": 2
   },
   "mant": {
@@ -223,9 +223,9 @@
   "emis": {
    "nombre": "Emisiones (huella descarbonizada)",
    "unidad": "t CO₂e",
-   "real": "14.577",
-   "ppto": "16.057",
-   "ejec": 90.8,
+   "real": "14.890",
+   "ppto": "14.719",
+   "ejec": 99,
    "p": 3
   }
  }
