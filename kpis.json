@@ -180,17 +180,17 @@
   "mant": {
    "nombre": "Plan de mantenimiento",
    "unidad": "%",
-   "real": "99,82 %",
+   "real": "99,62 %",
    "ppto": "98 %",
-   "ejec": 101.9,
+   "ejec": 101.7,
    "p": 3
   },
   "rotura": {
    "nombre": "Índice de rotura",
    "unidad": "",
-   "real": "0,84",
+   "real": "0,82",
    "ppto": "0,83",
-   "ejec": 98.8,
+   "ejec": 101.2,
    "inverso": true,
    "p": 3
   },
