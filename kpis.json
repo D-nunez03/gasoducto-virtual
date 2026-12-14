@@ -58,19 +58,18 @@
   "capex": {
    "nombre": "Ejecución CAPEX",
    "unidad": "$M",
-   "real": "10.171",
-   "ppto": "13.278",
-   "ejec": 77,
+   "real": "12.419",
+   "ppto": "14.261",
+   "ejec": 87,
    "p": 0
   },
   "clientes": {
    "nombre": "Clientes nuevos conectados",
    "unidad": "#",
-   "real": "24.682",
-   "ppto": "27.766",
-   "ejec": 88.9,
+   "real": "26.074",
+   "ppto": "25.530",
+   "ejec": 102,
    "p": 1,
-   "nota": "meta anual",
    "cuadro": false
   },
   "nrp": {
@@ -197,9 +196,9 @@
   "ami": {
    "nombre": "Medición avanzada (medidores)",
    "unidad": "#",
-   "real": "4.173",
-   "ppto": "4.226",
-   "ejec": 98.7,
+   "real": "4.251",
+   "ppto": "4.300",
+   "ejec": 98.9,
    "p": 3
   },
   "perd": {
@@ -214,7 +213,7 @@
   "ltifr": {
    "nombre": "Accidentalidad (LTIFR)",
    "unidad": "",
-   "real": "0,11",
+   "real": "0,09",
    "ppto": "0,2",
    "ejec": 100,
    "inverso": true,
