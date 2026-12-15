@@ -59,9 +59,10 @@
    "nombre": "Ejecución CAPEX",
    "unidad": "$M",
    "real": "12.419",
-   "ppto": "14.261",
-   "ejec": 87,
-   "p": 0
+   "ppto": "13.324",
+   "ejec": 93,
+   "p": 0,
+   "sub": "Sobre presupuesto ajustado al 90 %"
   },
   "clientes": {
    "nombre": "Clientes nuevos conectados",
